@@ -36,3 +36,8 @@ __pycache__/
 
 # Node modules (if needed later)
 node_modules/
+
+# Local project rules and customizations (not for GitHub)
+CLAUDE.md
+.github/agents/
+AGENT.md

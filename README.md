@@ -21,6 +21,12 @@
 - 預設儲存到 `Downloads\YTDL`
 - 支援 Premiere Pro 友善轉檔指令：`convert [檔案路徑]`
 
+## 關於 yt-dlp
+
+本工具為 [**yt-dlp/yt-dlp**](https://github.com/yt-dlp/yt-dlp) 專案提供支持。yt-dlp 是一個功能豐富、積極維護的命令行音訊/影片下載器，支援數百個網站。
+
+easy yt-dlp 是一個簡單的包裝工具，讓非技術用戶能輕鬆使用 yt-dlp 的強大功能，無需複雜的命令行操作。
+
 ## 注意
 
 - 若需要轉檔，請先把 `ffmpeg.exe` 放在同一個資料夾，或安裝到系統 PATH。
