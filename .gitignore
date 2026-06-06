@@ -40,4 +40,5 @@ node_modules/
 # Local project rules and customizations (not for GitHub)
 CLAUDE.md
 .github/agents/
+.github/instructions/
 AGENT.md

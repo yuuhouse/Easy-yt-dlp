@@ -1,4 +1,4 @@
-# easy yt-dlp
+# Easy yt-dlp
 
 一個為猴子等級用戶設計的 Windows 下載工具。
 
