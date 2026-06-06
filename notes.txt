@@ -1,0 +1,14 @@
+yt-dlp future ideas
+====================
+
+Possible menu options for Download-Videos.bat:
+
+1. Download video
+2. Download MP3/audio only
+3. Choose quality/format
+4. Download subtitles
+5. Download playlist
+6. Download using Chrome login cookies
+7. Transcode files Premiere Pro cannot import with: convert [file path] (added)
+
+Keep the tool simple first. Add these later when needed.

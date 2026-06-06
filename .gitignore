@@ -1,0 +1,38 @@
+# Executables
+yt-dlp.exe
+ffmpeg.exe
+*.exe
+
+# Downloaded videos and outputs
+Downloads/
+YTDL/
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+
+# IDE and editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
+
+# Python cache (if needed later)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node modules (if needed later)
+node_modules/
